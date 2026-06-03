@@ -17,19 +17,12 @@
             background-size: 24px 24px;
         }
 
-        /* 自定义滚动条，使其更符合整体风格 */
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #FFF5F7;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #FFB6C1;
-            border-radius: 10px;
-        }
+        /* 自定义滚动条 */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #FFF5F7; }
+        ::-webkit-scrollbar-thumb { background: #FFB6C1; border-radius: 10px; }
         
-        /* 拍立得照片风格的阴影和边框 */
+        /* 拍立得照片风格 */
         .polaroid {
             background: white;
             padding: 8px 8px 24px 8px;
@@ -37,16 +30,9 @@
             transform: rotate(-2deg);
             transition: transform 0.3s ease;
         }
-        .polaroid:hover {
-            transform: rotate(1deg) scale(1.02);
-            z-index: 10;
-        }
-        .polaroid-right {
-            transform: rotate(3deg);
-        }
-        .polaroid-right:hover {
-            transform: rotate(-1deg) scale(1.02);
-        }
+        .polaroid:hover { transform: rotate(1deg) scale(1.02); z-index: 10; }
+        .polaroid-right { transform: rotate(3deg); }
+        .polaroid-right:hover { transform: rotate(-1deg) scale(1.02); }
 
         /* 纸胶带效果 */
         .washi-tape {
@@ -79,9 +65,8 @@
 
     <div class="max-w-2xl mx-auto">
         
-        <!-- 头部区域：标题与简介 -->
+        <!-- 头部区域 -->
         <header class="text-center mb-10 relative">
-            <!-- 装饰性元素 -->
             <div class="absolute -top-6 -left-4 text-4xl animate-bounce" style="animation-duration: 3s;">✨</div>
             <div class="absolute top-10 -right-2 text-3xl animate-pulse">🌸</div>
             
@@ -93,47 +78,45 @@
                     🎀 南宁 48h 逃跑计划
                 </h1>
                 <h2 class="text-lg text-pink-400 font-medium mb-4">
-                    小仙女的周末打卡日记 📝
+                    带上定位！傻瓜式周末打卡日记 📝
                 </h2>
                 <p class="text-sm text-gray-500 leading-relaxed max-w-sm mx-auto">
-                    周五下班就出发！逃离喧嚣，去山野里吸氧，去老街里嗦粉。一份完美涵盖吃住行的南宁出片攻略请查收~ 💕
+                    周五下班就出发！吃住行详细地址已备好，直接复制进导航，带上闺蜜无脑冲就对了~ 💕
                 </p>
                 
-                <!-- 标签组 -->
                 <div class="flex flex-wrap justify-center gap-2 mt-4 text-xs font-semibold">
-                    <span class="bg-indigo-100 text-indigo-600 px-3 py-1.5 rounded-full"># 星夜出逃</span>
+                    <span class="bg-indigo-100 text-indigo-600 px-3 py-1.5 rounded-full"># 详细到门牌号</span>
                     <span class="bg-pink-100 text-pink-600 px-3 py-1.5 rounded-full"># 绝美民宿</span>
                     <span class="bg-blue-100 text-blue-600 px-3 py-1.5 rounded-full"># 拍照绝绝子</span>
                 </div>
             </div>
         </header>
 
-        <!-- 行李备忘录 (便利贴风格) -->
+        <!-- 行李备忘录 -->
         <section class="mb-12 flex justify-center">
             <div class="sticky-note relative p-6 w-full max-w-sm rounded-lg border border-yellow-200 transform rotate-1 hover:rotate-0 transition-transform">
                 <div class="washi-tape yellow"></div>
                 <h3 class="text-xl font-bold text-yellow-700 mb-4 text-center flex items-center justify-center gap-2">
                     <span>📋</span> 出发前清单
                 </h3>
-                <ul class="space-y-3 text-gray-700 font-medium">
+                <ul class="space-y-3 text-gray-700 font-medium text-sm">
                     <li class="check-item flex items-center gap-3" onclick="toggleCheck(this)">
                         <input type="checkbox" class="w-4 h-4 text-yellow-500 rounded border-yellow-400 focus:ring-yellow-500 pointer-events-none">
-                        <span>身份证、学生证 (部分景点半价)</span>
+                        <span>身份证、学生证 (青秀山半价)</span>
                     </li>
                     <li class="check-item flex items-center gap-3" onclick="toggleCheck(this)">
                         <input type="checkbox" class="w-4 h-4 text-yellow-500 rounded border-yellow-400 focus:ring-yellow-500 pointer-events-none">
-                        <span>充电宝、相机 (拍照必备📸)</span>
+                        <span>充电宝、小风扇 (南宁天气热情🔥)</span>
                     </li>
                     <li class="check-item flex items-center gap-3" onclick="toggleCheck(this)">
                         <input type="checkbox" class="w-4 h-4 text-yellow-500 rounded border-yellow-400 focus:ring-yellow-500 pointer-events-none">
-                        <span>换洗仙女裙、舒适平底鞋</span>
+                        <span>驱蚊液 (去植物园必带！)</span>
                     </li>
                     <li class="check-item flex items-center gap-3" onclick="toggleCheck(this)">
                         <input type="checkbox" class="w-4 h-4 text-yellow-500 rounded border-yellow-400 focus:ring-yellow-500 pointer-events-none">
                         <span>肠胃药 (防嗦粉水土不服💊)</span>
                     </li>
                 </ul>
-                <p class="text-xs text-yellow-600 mt-5 text-center opacity-80">💡 点击文字即可划掉打卡哦！</p>
             </div>
         </section>
 
@@ -158,8 +141,16 @@
                             <span class="text-xs font-bold text-indigo-500 bg-indigo-50 px-2 py-1 rounded-lg">逃离工位</span>
                         </div>
                         <p class="text-sm text-gray-600 leading-relaxed mb-3">
-                            周五下班直接冲向高铁站！带上精心准备的仙女裙，在车上敷个面膜，和姐妹一起期待美好的周末~ 目标：<strong>南宁东站</strong>！💨
+                            周五下班直接冲向高铁站！买票首选抵达<strong>南宁东站</strong>的车次，因为离市区近，地铁交通更方便。
                         </p>
+                        <!-- 地址卡片 -->
+                        <div class="mt-3 bg-indigo-50/50 p-3 rounded-xl border border-indigo-100 flex items-start text-xs text-gray-600">
+                            <span class="text-indigo-400 mr-2 text-sm">💡</span>
+                            <div>
+                                <strong class="text-gray-700 block mb-0.5">交通贴士：</strong>
+                                出高铁后直接根据指示牌去坐地铁1号线，南宁地铁可以扫码或刷支付宝，无需排队买票。
+                            </div>
+                        </div>
                     </div>
                 </div>
 
@@ -168,12 +159,21 @@
                     <div class="absolute -left-[38px] sm:-left-[54px] top-0 bg-white border-4 border-indigo-100 text-xl rounded-full w-10 h-10 flex items-center justify-center shadow-sm">🏨</div>
                     <div class="bg-white p-5 rounded-2xl shadow-sm border border-indigo-50 hover:shadow-md transition-shadow">
                         <div class="flex items-baseline justify-between mb-2">
-                            <h4 class="font-bold text-lg text-gray-800">22:30 抵达仙女基地</h4>
-                            <span class="text-xs font-bold text-blue-500 bg-blue-50 px-2 py-1 rounded-lg">奶油风民宿</span>
+                            <h4 class="font-bold text-lg text-gray-800">22:30 入住仙女基地</h4>
+                            <span class="text-xs font-bold text-blue-500 bg-blue-50 px-2 py-1 rounded-lg">安顿休息</span>
                         </div>
                         <p class="text-sm text-gray-600 leading-relaxed">
-                            入住提前订好的<strong>朝阳广场/青秀区</strong>附近的法式复古民宿（出行超方便！）。放下行李，在香香的浴缸里泡个澡洗去班味，美美地睡个美容觉，为明天的特种兵打卡充电！🛁✨
+                            强烈建议住在<strong>朝阳广场</strong>或<strong>三街两巷</strong>附近！这里是市中心，去吃夜市、逛街、搭地铁都超级方便。挑一家带浴缸的法式复古民宿，美美睡一觉！
                         </p>
+                        <!-- 地址卡片 -->
+                        <div class="mt-3 bg-indigo-50/50 p-3 rounded-xl border border-indigo-100 flex items-start text-xs text-gray-600">
+                            <span class="text-indigo-400 mr-2 text-sm">📍</span>
+                            <div>
+                                <strong class="text-gray-700 block mb-0.5">住宿推荐与定位：</strong>
+                                推荐搜索【漫居·江景/法式复古】类民宿，或者【桔子酒店(朝阳广场店)】。<br>
+                                🗺️ 商圈坐标：兴宁区朝阳路与民生路交汇处（近地铁1/2号线朝阳广场站）
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -189,19 +189,26 @@
                 <div class="flex-grow border-t-2 border-pink-200 border-dashed ml-4"></div>
             </div>
 
-            <!-- 时间轴容器 -->
             <div class="relative pl-6 sm:pl-10 border-l-4 border-pink-100 border-dotted space-y-8 ml-4">
                 
                 <div class="relative">
                     <div class="absolute -left-[38px] sm:-left-[54px] top-0 bg-white border-4 border-pink-100 text-xl rounded-full w-10 h-10 flex items-center justify-center shadow-sm">🍜</div>
                     <div class="bg-white p-5 rounded-2xl shadow-sm border border-pink-50 hover:shadow-md transition-shadow">
                         <div class="flex items-baseline justify-between mb-2">
-                            <h4 class="font-bold text-lg text-gray-800">11:00 寻味老城</h4>
-                            <span class="text-xs font-bold text-pink-400 bg-pink-50 px-2 py-1 rounded-lg">嗦粉达人</span>
+                            <h4 class="font-bold text-lg text-gray-800">10:30 嗦粉大业</h4>
+                            <span class="text-xs font-bold text-pink-400 bg-pink-50 px-2 py-1 rounded-lg">唤醒味蕾</span>
                         </div>
                         <p class="text-sm text-gray-600 leading-relaxed mb-3">
-                            睡到自然醒！出门的第一站，当然是一碗酸辣开胃的<strong>老友粉</strong>啦！再配上一份酸甜爽脆的<strong>“酸嘢”</strong>，瞬间唤醒南方味蕾，简直不要太幸福~ 🤤
+                            睡到自然醒，出门直奔南宁非遗美食——老友粉！酸辣鲜香，再加一份脆皮碎肉，绝了！吃完在路边买一份拌了辣椒盐的芒果“酸嘢”解腻。
                         </p>
+                        <div class="mt-3 bg-pink-50/50 p-3 rounded-xl border border-pink-100 flex items-start text-xs text-gray-600">
+                            <span class="text-pink-400 mr-2 text-sm">📍</span>
+                            <div>
+                                <strong class="text-gray-700 block mb-0.5">导航地址：舒记老友粉 (七星路总店)</strong>
+                                🗺️ 青秀区七星路44号<br>
+                                💡 点单攻略：老友猪肉粉/老友牛肉粉 + 必加配菜（鹌鹑蛋、油条）
+                            </div>
+                        </div>
                     </div>
                 </div>
 
@@ -209,12 +216,20 @@
                     <div class="absolute -left-[38px] sm:-left-[54px] top-0 bg-white border-4 border-pink-100 text-xl rounded-full w-10 h-10 flex items-center justify-center shadow-sm">📸</div>
                     <div class="bg-white p-5 rounded-2xl shadow-sm border border-pink-50 hover:shadow-md transition-shadow">
                         <div class="flex items-baseline justify-between mb-2">
-                            <h4 class="font-bold text-lg text-gray-800">14:00 粗野自然</h4>
-                            <span class="text-xs font-bold text-teal-500 bg-teal-50 px-2 py-1 rounded-lg">废土风出片</span>
+                            <h4 class="font-bold text-lg text-gray-800">14:00 矿坑废土大片</h4>
+                            <span class="text-xs font-bold text-teal-500 bg-teal-50 px-2 py-1 rounded-lg">出片圣地</span>
                         </div>
                         <p class="text-sm text-gray-600 leading-relaxed mb-4">
-                            前往<strong>园博园·矿坑花园</strong>。谁能想到废弃采石场居然这么好拍！穿上酷酷的衣服或者仙女裙，下沉式极简美学让你分分钟拍出杂志大片。
+                            吃饱喝足去园博园里的“矿坑花园”。下沉式悬崖瀑布+极简工业风，穿上酷酷的黑裙子或辣妹装，随便一拍就是暗黑杂志风！
                         </p>
+                        <div class="mt-3 mb-4 bg-pink-50/50 p-3 rounded-xl border border-pink-100 flex items-start text-xs text-gray-600">
+                            <span class="text-pink-400 mr-2 text-sm">📍</span>
+                            <div>
+                                <strong class="text-gray-700 block mb-0.5">导航地址：南宁园博园-矿坑花园</strong>
+                                🗺️ 邕宁区蒲兴大道20号（建议打车前往）<br>
+                                💡 游玩贴士：园区超大，进门一定要花 20r 租观光车，保存体力！
+                            </div>
+                        </div>
                         <div class="w-48 mx-auto polaroid relative">
                             <div class="washi-tape"></div>
                             <img src="https://placehold.co/400x300/FFE4E1/FF69B4?text=Click!+📸" alt="矿坑花园" class="w-full h-auto rounded-sm">
@@ -223,28 +238,23 @@
                 </div>
 
                 <div class="relative">
-                    <div class="absolute -left-[38px] sm:-left-[54px] top-0 bg-white border-4 border-pink-100 text-xl rounded-full w-10 h-10 flex items-center justify-center shadow-sm">✨</div>
-                    <div class="bg-white p-5 rounded-2xl shadow-sm border border-pink-50 hover:shadow-md transition-shadow">
-                        <div class="flex items-baseline justify-between mb-2">
-                            <h4 class="font-bold text-lg text-gray-800">17:00 历史质感</h4>
-                            <span class="text-xs font-bold text-purple-400 bg-purple-50 px-2 py-1 rounded-lg">非遗美学</span>
-                        </div>
-                        <p class="text-sm text-gray-600 leading-relaxed">
-                            来<strong>区博物馆新馆</strong>吹吹空调。在极简光影中，近距离观赏苗银的Bling Bling和壮锦的精妙细节，感受沉淀下来的浪漫。
-                        </p>
-                    </div>
-                </div>
-
-                <div class="relative">
                     <div class="absolute -left-[38px] sm:-left-[54px] top-0 bg-white border-4 border-pink-100 text-xl rounded-full w-10 h-10 flex items-center justify-center shadow-sm">🏮</div>
                     <div class="bg-white p-5 rounded-2xl shadow-sm border border-pink-50 hover:shadow-md transition-shadow">
                         <div class="flex items-baseline justify-between mb-2">
-                            <h4 class="font-bold text-lg text-gray-800">19:30 换装夜游</h4>
-                            <span class="text-xs font-bold text-red-400 bg-red-50 px-2 py-1 rounded-lg">沉浸式体验</span>
+                            <h4 class="font-bold text-lg text-gray-800">19:30 苗疆少女夜游</h4>
+                            <span class="text-xs font-bold text-red-400 bg-red-50 px-2 py-1 rounded-lg">沉浸式变装</span>
                         </div>
                         <p class="text-sm text-gray-600 leading-relaxed">
-                            夜幕降临，去<strong>三街两巷</strong>。青砖黛瓦下，挑一套绝美的苗族/壮族服饰，化身苗疆少女，在灯笼下拍一组氛围感夜景写真！🎆
+                            夜幕降临回到市中心。在青砖黛瓦的古巷子里，找一家旅拍店做个苗族或壮族造型，化身满身银饰闪闪发光的苗疆少女，拍氛围感夜景！
                         </p>
+                        <div class="mt-3 bg-pink-50/50 p-3 rounded-xl border border-pink-100 flex items-start text-xs text-gray-600">
+                            <span class="text-pink-400 mr-2 text-sm">📍</span>
+                            <div>
+                                <strong class="text-gray-700 block mb-0.5">导航地址：三街两巷历史文化街区</strong>
+                                🗺️ 兴宁区民族大道37号（靠近市中心，步行或骑共享单车即达）<br>
+                                💡 晚餐建议：可以在街区内的【建政路夜市摊】吃烤生蚝、卷筒粉。
+                            </div>
+                        </div>
                     </div>
                 </div>
 
@@ -261,7 +271,6 @@
                 <div class="flex-grow border-t-2 border-purple-200 border-dashed ml-4"></div>
             </div>
 
-            <!-- 时间轴容器 -->
             <div class="relative pl-6 sm:pl-10 border-l-4 border-purple-100 border-dotted space-y-8 ml-4">
                 
                 <div class="relative">
@@ -272,8 +281,16 @@
                             <span class="text-xs font-bold text-green-500 bg-green-50 px-2 py-1 rounded-lg">森系精灵</span>
                         </div>
                         <p class="text-sm text-gray-600 leading-relaxed mb-4">
-                            早起去<strong>青秀山·荫生植物园</strong>！穿梭在比人还高的巨大蕨类与绝美兰花中，捕捉清晨神仙般的丁达尔效应，当一日森林精灵。🌲
+                            早起去青秀山的“荫生植物园”！这里到处是喷雾和巨型蕨类，早晨的光线穿透树叶，绝美丁达尔效应，穿白裙子去当森林精灵~
                         </p>
+                        <div class="mt-3 mb-4 bg-purple-50/50 p-3 rounded-xl border border-purple-100 flex items-start text-xs text-gray-600">
+                            <span class="text-purple-400 mr-2 text-sm">📍</span>
+                            <div>
+                                <strong class="text-gray-700 block mb-0.5">导航地址：青秀山风景区 (北门)</strong>
+                                🗺️ 青秀区凤岭南路6号<br>
+                                💡 防坑指南：必须从【北门】进！进门后花 5r 坐小火车直达“荫生植物园”，少走弯路。
+                            </div>
+                        </div>
                         <div class="w-48 mx-auto polaroid polaroid-right relative">
                             <div class="washi-tape blue"></div>
                             <img src="https://placehold.co/400x300/E0F8E9/2E8B57?text=Forest+Vibes" alt="青秀山" class="w-full h-auto rounded-sm">
@@ -285,12 +302,19 @@
                     <div class="absolute -left-[38px] sm:-left-[54px] top-0 bg-white border-4 border-purple-100 text-xl rounded-full w-10 h-10 flex items-center justify-center shadow-sm">🍧</div>
                     <div class="bg-white p-5 rounded-2xl shadow-sm border border-purple-50 hover:shadow-md transition-shadow">
                         <div class="flex items-baseline justify-between mb-2">
-                            <h4 class="font-bold text-lg text-gray-800">12:30 桂味新尝</h4>
-                            <span class="text-xs font-bold text-orange-400 bg-orange-50 px-2 py-1 rounded-lg">干饭人</span>
+                            <h4 class="font-bold text-lg text-gray-800">13:00 桂菜打卡</h4>
+                            <span class="text-xs font-bold text-orange-400 bg-orange-50 px-2 py-1 rounded-lg">精致干饭</span>
                         </div>
                         <p class="text-sm text-gray-600 leading-relaxed">
-                            午餐安排！品尝外酥里嫩的<strong>巴马烤香猪</strong>和鲜美的<strong>老友鱼</strong>，体验新派桂菜精致又接地气的烟火气。
+                            下山后打车去万象城吃一顿正宗又环境好的新派桂菜。必点巴马烤香猪（皮超级脆！）和老友鱼，体验精致版的广西味道。
                         </p>
+                        <div class="mt-3 bg-purple-50/50 p-3 rounded-xl border border-purple-100 flex items-start text-xs text-gray-600">
+                            <span class="text-purple-400 mr-2 text-sm">📍</span>
+                            <div>
+                                <strong class="text-gray-700 block mb-0.5">导航地址：桂小厨 (万象城店)</strong>
+                                🗺️ 青秀区民族大道136号万象城 L4 层
+                            </div>
+                        </div>
                     </div>
                 </div>
 
@@ -298,12 +322,20 @@
                     <div class="absolute -left-[38px] sm:-left-[54px] top-0 bg-white border-4 border-purple-100 text-xl rounded-full w-10 h-10 flex items-center justify-center shadow-sm">☕</div>
                     <div class="bg-white p-5 rounded-2xl shadow-sm border border-purple-50 hover:shadow-md transition-shadow">
                         <div class="flex items-baseline justify-between mb-2">
-                            <h4 class="font-bold text-lg text-gray-800">14:30 工业与咖啡</h4>
-                            <span class="text-xs font-bold text-amber-500 bg-amber-50 px-2 py-1 rounded-lg">打卡圣地</span>
+                            <h4 class="font-bold text-lg text-gray-800">15:00 咖啡慢时光</h4>
+                            <span class="text-xs font-bold text-amber-500 bg-amber-50 px-2 py-1 rounded-lg">工业风街区</span>
                         </div>
                         <p class="text-sm text-gray-600 leading-relaxed">
-                            下午茶时间~ 来到<strong>百益·上河城</strong>。在红砖老厂房改造的复古街区逛逛，点一杯广西特色的<strong>水牛奶拿铁</strong>，享受慢时光。
+                            下午来到百益上河城。这里由老厂房改造，红砖墙超适合街拍。找一家顺眼的独立咖啡馆，点一杯广西独有的**水牛奶拿铁**，甜丝丝的超好喝。
                         </p>
+                        <div class="mt-3 bg-purple-50/50 p-3 rounded-xl border border-purple-100 flex items-start text-xs text-gray-600">
+                            <span class="text-purple-400 mr-2 text-sm">📍</span>
+                            <div>
+                                <strong class="text-gray-700 block mb-0.5">导航地址：百益·上河城</strong>
+                                🗺️ 江南区亭洪路45号<br>
+                                💡 伴手礼：可以在这边买些袋装的轩妈蛋黄酥或水牛奶带给同事。
+                            </div>
+                        </div>
                     </div>
                 </div>
 
@@ -315,7 +347,7 @@
                             <span class="text-xs font-bold text-rose-500 bg-rose-50 px-2 py-1 rounded-lg">下次见啦</span>
                         </div>
                         <p class="text-sm text-gray-600 leading-relaxed">
-                            带着满手机的人生照片、吃得饱饱的肚子，坐上返程的高铁。结束完美的周末逃跑计划，南宁，我们下次再见啦！👋💕
+                            带着满手机的人生照片、吃得饱饱的肚子，坐上返程的高铁。完美结束 48 小时的出逃计划！👋💕
                         </p>
                     </div>
                 </div>
